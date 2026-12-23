@@ -1,5 +1,9 @@
 # Changelog
 
+## [v2.0.0](https://github.com/uphold/topper-web-sdk/releases/tag/v2.0.0) (2026-12-23)
+- Deprecate old mobile flags [\#33](https://github.com/uphold/topper-web-sdk/pull/33) ([andre-geraldes](https://github.com/andre-geraldes))
+- Add is_safari_view_controller flag [\#31](https://github.com/uphold/topper-web-sdk/pull/31) ([andregoncalvesdev](https://github.com/andregoncalvesdev))
+
 ## [v1.0.0](https://github.com/uphold/topper-web-sdk/releases/tag/v1.0.0) (2026-06-01)
 
 ## [v0.12.0](https://github.com/uphold/topper-web-sdk/releases/tag/v0.12.0) (2026-06-01)
